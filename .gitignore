@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+mods.db-wal
+mods.db-shm
+*.log
